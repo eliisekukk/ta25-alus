@@ -4,4 +4,17 @@
 # Väljasta selle stringi kolm keskmist sümbolit.
 # (stringi meetodid, list)
 
-x = input("Enter a word: ")
+
+text = input("Enter a word: ")
+
+text = text.strip()
+
+print(text)
+
+if len(text) <7 or len(text) % 2 == 0:
+    print("text must be longer than 7 characters and an odd number")
+else:
+    middle_index = len(text) // 2
+    middle_chars = text[middle_index - 1: middle_index + 2]
+    print("The three middle characters are:", middle_chars)    
+    
